@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/astronomer-umer/cta-releases/releases/download/v1.5.0/Construction.Takeoff.Assistant.Setup.exe",
-  "sha256": "d7a8eaac86f5dee96ba98642d8f155e41282235cbe10d31a005e382e62554dd9",
-  "size": 180195533,
-  "release_notes": "# CTA 1.5.0\n\nThe app now says what it is doing while it works, and the screens around\nit tell the truth.",
-  "signature": "7Tmu9AoFAksVhtjOD/zGpDnuWhh4VLI6Tm2KfthP83g+qg0LujM2YIucCUM2jLZlQNMI4Q7JyXu5iHauBnp+CQ=="
+  "version": "1.5.1",
+  "url": "https://github.com/astronomer-umer/cta-releases/releases/download/v1.5.1/Construction.Takeoff.Assistant.Setup.exe",
+  "sha256": "5ffcccc42e671ba56197df4af38bca106fa0381db264749b88ba0a0d427bbb64",
+  "size": 270523279,
+  "release_notes": "# CTA 1.5.1\n\nThe build now does everything it needs to do on a new machine without\nasking the client for anything, and it cannot be confused with an older\nbuild that wrote items on the same drawing.",
+  "signature": "ptInBjqQ3Z41dOFallYjFONGGJDkSEpWSRLGu6T3PDSjVgkvAWfqY4BbQv5IJjqhktqa4poTxMS2KejeVtTJDw=="
 }
