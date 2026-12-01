@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/astronomer-umer/cta-releases/releases/download/v1.5.1/Construction.Takeoff.Assistant.Setup.exe",
-  "sha256": "5ffcccc42e671ba56197df4af38bca106fa0381db264749b88ba0a0d427bbb64",
-  "size": 270523279,
-  "release_notes": "# CTA 1.5.1\n\nThe build now does everything it needs to do on a new machine without\nasking the client for anything, and it cannot be confused with an older\nbuild that wrote items on the same drawing.",
-  "signature": "ptInBjqQ3Z41dOFallYjFONGGJDkSEpWSRLGu6T3PDSjVgkvAWfqY4BbQv5IJjqhktqa4poTxMS2KejeVtTJDw=="
+  "version": "1.5.2",
+  "url": "https://github.com/astronomer-umer/cta-releases/releases/download/v1.5.2/Construction.Takeoff.Assistant.Setup.exe",
+  "sha256": "cb0300df88491ca500f651cfa735b756ac7797a9673160a67b68655f28ede318",
+  "size": 270543199,
+  "release_notes": "# CTA 1.5.2\n\nThis build is about what happens when something goes wrong on a machine\nthat nobody else can get into. The take-off itself is unchanged.",
+  "signature": "PbU6b4hs7vhVUUtGEbn4KXfm3GPWY+ozz5KrbtWFgJd4z/HTXR5WAc/HNFjVBOp263h2Wl6OguOiLsK2cvyaCg=="
 }
